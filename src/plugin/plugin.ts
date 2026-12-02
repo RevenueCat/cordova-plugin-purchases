@@ -711,7 +711,7 @@ export enum STOREKIT_VERSION {
    */
   STOREKIT_2 = "STOREKIT_2",
   /**
-   * Let RevenueCat use the most appropiate version of StoreKit
+   * Let RevenueCat use the most appropriate version of StoreKit
    */
   DEFAULT = "DEFAULT",
 }
@@ -847,7 +847,7 @@ export interface SubscriptionOption {
   readonly storeProductId: string;
 
   /**
-   * Identifer of the subscription associated with this SubscriptionOption
+   * Identifier of the subscription associated with this SubscriptionOption
    * This will be {subId}
    */
   readonly productId: string;
@@ -1284,7 +1284,7 @@ class Purchases {
 
   /**
    * iOS 18.0+ only. Use this function to retrieve the eligible win-back offers that a subscriber
-   * is eligible for for a given product.
+   * is eligible for a given product.
    *
    * @param {PurchasesStoreProduct} product The product the user intends to purchase.
    * @param {function(PurchasesWinBackOffer[]):void} callback Callback triggered after a successful getEligibleWinBackOffersForProduct call.
@@ -1337,7 +1337,7 @@ class Purchases {
 
   /**
    * iOS 18.0+ only. Use this function to retrieve the eligible win-back offers that a subscriber
-   * is eligible for for a given package.
+   * is eligible for a given package.
    *
    * @param {PurchasesPackage} package The package the user intends to purchase.
    * @param {function(PurchasesWinBackOffer[]):void} callback Callback triggered after a successful getEligibleWinBackOffersForPackage call.
@@ -1770,7 +1770,7 @@ class Purchases {
    * @warning You need to finish the transaction yourself after calling this method.
    *
    * @param {string} productID Product ID that was just purchased
-   * @returns {Promise<PurchasesStoreTransaction>} If there was a transacton found and handled for the provided product ID.
+   * @returns {Promise<PurchasesStoreTransaction>} If there was a transaction found and handled for the provided product ID.
    */
   public static recordPurchase(
     productID: string,

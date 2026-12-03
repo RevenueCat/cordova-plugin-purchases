@@ -1,17 +1,13 @@
 ## RevenueCat SDK
 ### 📦 Dependency Updates
-* [RENOVATE] Update dependency revenuecat to v6 via RevenueCat Git Bot (@RCGitBot)
-* [RENOVATE] Update dependency revenuecat to v5 via RevenueCat Git Bot (@RCGitBot)
-* [AUTOMATIC BUMP] Updates purchases-hybrid-common to 21.3.0 via RevenueCat Git Bot (@RCGitBot)
-  * [Android 11.5.0](https://github.com/RevenueCat/purchases-android/releases/tag/11.5.0)
-  * [iOS 5.106.0](https://github.com/RevenueCat/purchases-ios/releases/tag/5.106.0)
-  * [iOS 5.105.0](https://github.com/RevenueCat/purchases-ios/releases/tag/5.105.0)
-  * [iOS 5.104.0](https://github.com/RevenueCat/purchases-ios/releases/tag/5.104.0)
-* [RENOVATE] Update dependency revenuecat to v4.17.1 via RevenueCat Git Bot (@RCGitBot)
-* [AUTOMATIC BUMP] Updates purchases-hybrid-common to 21.2.0 via RevenueCat Git Bot (@RCGitBot)
-* [AUTOMATIC BUMP] Updates purchases-hybrid-common to 21.1.0 via RevenueCat Git Bot (@RCGitBot)
+* [AUTOMATIC BUMP] Updates purchases-hybrid-common to 21.4.1 via RevenueCat Git Bot (@RCGitBot)
+  * [Android 11.6.0](https://github.com/RevenueCat/purchases-android/releases/tag/11.6.0)
+* [AUTOMATIC BUMP] Updates purchases-hybrid-common to 21.4.0 via RevenueCat Git Bot (@RCGitBot)
 
 ### 🔄 Other Changes
-* docs: fix typos in doc comments via Will Taylor (@fire-at-will)
-* ci: run the release train for the release-train-cordova schedule via Antonio Pallares (@ajpallares)
-* docs: rewrite the README via Aloysius Paredes (@aloysius-rc)
+* ci(cordova): run the release bump from the SDK folder via Álvaro Brey (@AlvaroBrey)
+* ci: develop, export and release cordova from the monorepo via Antonio Pallares (@ajpallares)
+* chore: install the npm dependencies of a committed package-lock.json via Antonio Pallares (@ajpallares)
+* ci: skip the folder mirror when CI runs from the monorepo via Antonio Pallares (@ajpallares)
+* ci: read the repo name from origin and tag releases with the SDK folder via Antonio Pallares (@ajpallares)
+* ci: load a deploy key for the docs push when CI runs from a folder via Álvaro Brey (@AlvaroBrey)

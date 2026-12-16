@@ -104,7 +104,7 @@ extension CDVPurchasesPlugin {
     }
 
     var platformFlavorVersion: String {
-        return "9.0.8"
+        return "9.0.9"
     }
 
 }

@@ -3,4 +3,4 @@ source "https://rubygems.org"
 gem 'xcodeproj'
 gem 'fastlane'
 gem 'danger'
-gem "fastlane-plugin-revenuecat_internal", git: "https://github.com/RevenueCat/fastlane-plugin-revenuecat_internal", tag: "v0.8.0"
+gem "fastlane-plugin-revenuecat_internal", git: "https://github.com/RevenueCat/fastlane-plugin-revenuecat_internal", tag: "v0.9.1"

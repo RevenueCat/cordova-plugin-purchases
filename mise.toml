@@ -9,4 +9,4 @@ compile = false
 [tools]
 java = "liberica-17.0.21.1+5"
 gradle = "8.7"
-ruby = "3.3.14"
+ruby = "3.4.13"

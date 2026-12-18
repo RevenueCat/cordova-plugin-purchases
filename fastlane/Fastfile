@@ -7,7 +7,8 @@ files_with_version_number = {
 }
 files_to_update_phc_version = {
   'plugin.xml' => [
-    'com.revenuecat.purchases:purchases-hybrid-common:{x}'
+    'com.revenuecat.purchases:purchases-hybrid-common:{x}',
+    'com.revenuecat.purchases:purchases-hybrid-common-store-amazon:{x}'
   ],
   'Package.swift' => [
     'purchases-hybrid-common.git", exact: "{x}"'
